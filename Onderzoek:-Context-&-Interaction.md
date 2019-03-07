@@ -1,6 +1,11 @@
 # Competitor Analysis
 
-## Dating websites & apps
+**Inhoud**
+1. [Lijst dating websites & apps](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#dating-websites--apps)
+2. [Analyse](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#analyse)
+3. [User Journeys]()
+
+## Lijst dating websites & apps
 
 * [eHarmony](https://www.eharmony.co.uk/)
 * [Ship](http://www.getshipped.com/)
@@ -32,14 +37,17 @@
 * [Hater](https://www.haterdater.com/)
 * [Sapio](http://www.getsapio.com/)
 
-#### Binnenkort verkrijgbaar
-* [Happii](https://www.happii.co.uk/)
+**Binnenkort verkrijgbaar**
 
-#### Vrienden zoeken
-* [Spotafriend](https://www.spotafriend.co/)
+[Happii](https://www.happii.co.uk/)
 
-#### Date review
-* [Do I Date](https://www.doidate.com/)
+**Vrienden zoeken**
+
+[Spotafriend](https://www.spotafriend.co/)
+
+**Date review**
+
+[Do I Date](https://www.doidate.com/)
 
 
 ## Analyse
@@ -62,3 +70,6 @@ Badoo is 's werelds meest gebruikte dating app met meer dan 415 miljoen gebruike
 * [Bustle - Here's How Dating App Badoo's Photo Verification Will Wipe Out Catfishing](https://www.bustle.com/articles/150147-heres-how-dating-app-badoos-photo-verification-will-wipe-out-catfishing)
 * [Wikipedia - Badoo](https://en.wikipedia.org/wiki/Badoo)
 * [The Evening Standard - Forget swiping, the future of dating apps is going live](https://www.standard.co.uk/tech/badoo-live-dating-apps-future-a3857936.html)
+
+
+## User Journeys
