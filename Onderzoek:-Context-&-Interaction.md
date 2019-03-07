@@ -1,8 +1,9 @@
 # Competitor Analysis
 
-### Lijst Dating websites
+## Dating websites & apps
 
 * [eHarmony](https://www.eharmony.co.uk/)
+* [Ship](http://www.getshipped.com/)
 * [Match](https://www.match.com/)
 * [Tinder](https://tinder.com/)
 * [Zoosk](https://www.zoosk.com/)
@@ -10,11 +11,13 @@
 * [Plenty Of Fish](https://www.pof.com/)
 * [Lexa](https://www.lexa.nl/)
 * [Parship](https://www.parship.nl/)
+* [Huggle](https://huggle.com/)
 * [OurTime](https://www.ourtime.nl/)
 * [Badoo](https://badoo.com/)
 * [EliteDating](https://www.elitedating.nl/)
 * [Happn](https://www.happn.com/)
 * [e-Matching](https://www.e-matching.nl/)
+* [Lumen](https://lumenapp.com/)
 * [FreeDating](https://www.freedating.co.uk/)
 * [Lavalife](http://lavalife.com/)
 * [OkCupid](https://www.okcupid.com/)
@@ -29,18 +32,32 @@
 * [Hater](https://www.haterdater.com/)
 * [Sapio](http://www.getsapio.com/)
 
+Binnenkort verkrijgbaar
+* [Happii](https://www.happii.co.uk/)
+
 Vrienden zoeken
 * [Spotafriend](https://www.spotafriend.co/)
 
-Date recenseren
+Date review
 * [Do I Date](https://www.doidate.com/)
+
 
 ## Analyse
 
-**Onderzochte dating websites:**
-1. OkCupid
-2. Tinder
-3. Hinge
-4. Badoo
-5. Happn
-6. Sapio 
+* Badoo
+* OkCupid
+* Tinder
+* Hinge
+* Happn
+* Sapio
+
+### Badoo
+
+Badoo is 's werelds meest gebruikte dating app met meer dan 415 miljoen gebruikers. Op Badoo kun je nieuwe dates vinden, nieuwe vrienden maken of gewoon chatten.
+
+#### Bronnen
+
+* [Behance - New Badoo Identity](https://www.behance.net/gallery/55344175/New-Badoo-identity)
+* [Bustle - Here's How Dating App Badoo's Photo Verification Will Wipe Out Catfishing](https://www.bustle.com/articles/150147-heres-how-dating-app-badoos-photo-verification-will-wipe-out-catfishing)
+* [Wikipedia - Badoo](https://en.wikipedia.org/wiki/Badoo)
+* [The Evening Standard - Forget swiping, the future of dating apps is going live](https://www.standard.co.uk/tech/badoo-live-dating-apps-future-a3857936.html)
