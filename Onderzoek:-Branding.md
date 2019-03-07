@@ -1,4 +1,4 @@
-# Moodboards
+# Style Guides
 
 # Functionalities
 
