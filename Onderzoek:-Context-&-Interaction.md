@@ -1,6 +1,5 @@
 # Competitor Analysis
 
-**Inhoud**
 1. [Lijst dating websites & apps](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#dating-websites--apps)
 2. [Analyse](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#analyse)
 3. [User Journeys]()
