@@ -64,7 +64,7 @@
 
 ![Badoo homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/Badoo.png)
 
-### 
+### Omschrijving
 Badoo is 's werelds meest gebruikte dating app met meer dan 415 miljoen gebruikers. Op Badoo kun je nieuwe dates vinden, nieuwe vrienden maken of gewoon chatten. Het heeft een groot netwerk verspreid over 190 landen en is beschikbaar in 47 talen. Badoo is een [_freemium_](https://hbr.org/2014/05/making-freemium-work) dienst met als tagline _**Bigger than Dating**_.
 
 ### Gebruiker
@@ -85,6 +85,8 @@ Gebruikersdoelen:
 
 ![OkCupid homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/OkCupid.png)
 
+### Omschrijving
+
 ### Gebruiker
 
 Intenties:
@@ -96,6 +98,8 @@ Gebruikersdoelen:
 ## Tinder
 
 ![Tinder homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/Tinder.jpg)
+
+### Omschrijving
 
 ### Gebruiker
 
@@ -110,6 +114,8 @@ Gebruikersdoelen:
 
 ![Hinge homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/Hinge.jpg)
 
+### Omschrijving
+
 ### Gebruiker
 
 Intenties:
@@ -122,6 +128,8 @@ Gebruikersdoelen:
 
 ![Happn homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/Happn.jpg)
 
+### Omschrijving
+
 ### Gebruiker
 
 Intenties:
@@ -133,6 +141,8 @@ Gebruikersdoelen:
 ## Sapio
 
 ![Sapio homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/Sapio.png)
+
+### Omschrijving
 
 ### Gebruiker
 
