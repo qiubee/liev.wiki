@@ -32,19 +32,19 @@
 * [Hater](https://www.haterdater.com/)
 * [Sapio](http://www.getsapio.com/)
 
-Binnenkort verkrijgbaar
+#### Binnenkort verkrijgbaar
 * [Happii](https://www.happii.co.uk/)
 
-Vrienden zoeken
+#### Vrienden zoeken
 * [Spotafriend](https://www.spotafriend.co/)
 
-Date review
+#### Date review
 * [Do I Date](https://www.doidate.com/)
 
 
 ## Analyse
 
-1. Badoo
+1. [Badoo](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/_edit#badoo)
 2. OkCupid
 3. Tinder
 4. Hinge
