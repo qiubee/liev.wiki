@@ -2,7 +2,7 @@
 
 1. [Lijst dating websites & apps](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#dating-websites--apps)
 2. [Analyse](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#analyse)
-3. [User Journeys]()
+3. [User Journeys](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#user-journeys)
 
 # Lijst dating websites & apps
 
@@ -11,6 +11,8 @@
 * [Match](https://www.match.com/)
 * [Tinder](https://tinder.com/)
 * [Zoosk](https://www.zoosk.com/)
+* [MeetMe](https://www.meetme.com/)
+* [Lovoo](https://www.lovoo.com/)
 * [The Inner Circle](https://www.theinnercircle.co/)
 * [Plenty Of Fish](https://www.pof.com/)
 * [Lexa](https://www.lexa.nl/)
@@ -61,7 +63,9 @@
 ## Badoo
 
 ![Badoo homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/Badoo.png)
-Badoo is 's werelds meest gebruikte dating app met meer dan 415 miljoen gebruikers. Op Badoo kun je nieuwe dates vinden, nieuwe vrienden maken of gewoon chatten.
+
+### 
+Badoo is 's werelds meest gebruikte dating app met meer dan 415 miljoen gebruikers. Op Badoo kun je nieuwe dates vinden, nieuwe vrienden maken of gewoon chatten. Het heeft een groot netwerk verspreid over 190 landen en is beschikbaar in 47 talen. Badoo is een [_freemium_](https://hbr.org/2014/05/making-freemium-work) dienst met als tagline _**Bigger than Dating**_.
 
 ### Gebruiker
 
@@ -75,6 +79,7 @@ Gebruikersdoelen:
 * [**Bustle** - Here's How Dating App Badoo's Photo Verification Will Wipe Out Catfishing](https://www.bustle.com/articles/150147-heres-how-dating-app-badoos-photo-verification-will-wipe-out-catfishing)
 * [**Wikipedia** - Badoo](https://en.wikipedia.org/wiki/Badoo)
 * [**The Evening Standard** - Forget swiping, the future of dating apps is going live](https://www.standard.co.uk/tech/badoo-live-dating-apps-future-a3857936.html)
+* [**Ignite Social Media** - Social Network Analysis Report – Demographic (July 31, 2012)](https://www.ignitesocialmedia.com/social-media-stats/2012-social-network-analysis-report/)
 
 ## OkCupid
 
@@ -99,6 +104,7 @@ Intenties:
 Gebruikersdoelen:
 
 #### Bronnen
+* [**Business Of Apps** - Tinder Revenue and Usage Statistics (2018)](http://www.businessofapps.com/data/tinder-statistics/)
 
 ## Hinge
 
