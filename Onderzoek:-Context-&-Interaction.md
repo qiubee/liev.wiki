@@ -53,6 +53,7 @@ Date review
 
 ### Badoo
 
+![Badoo homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/Badoo.png)
 Badoo is 's werelds meest gebruikte dating app met meer dan 415 miljoen gebruikers. Op Badoo kun je nieuwe dates vinden, nieuwe vrienden maken of gewoon chatten.
 
 #### Bronnen
