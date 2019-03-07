@@ -1,7 +1,7 @@
 Welcome to the lets-date wiki!
 
 ## Inhoud
-**Onderzoek** 
+### Onderzoek
 
 1. [Context & Interaction](https://github.com/qiubee/lets-date/wiki/Onderzoek:-Context-&-Interaction)
    1. [Competitor Analysis](https://github.com/qiubee/lets-date/wiki/Onderzoek:-Context-&-Interaction#competitor-analysis)
@@ -9,7 +9,7 @@ Welcome to the lets-date wiki!
    1. [Moodboards](https://github.com/qiubee/lets-date/wiki/Onderzoek:-Branding#moodboards)
    2. [Functionalities](https://github.com/qiubee/lets-date/wiki/Onderzoek:-Branding#functionalities)
 
-**Product**
+### Product
 
 3. [Design Specifications](https://github.com/qiubee/lets-date/wiki/Product:-Design-Specifications)
    1. [Job Stories](https://github.com/qiubee/lets-date/wiki/Product:-Design-Specifications#job-stories)
