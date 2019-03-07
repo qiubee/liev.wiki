@@ -44,12 +44,12 @@ Date review
 
 ## Analyse
 
-* Badoo
-* OkCupid
-* Tinder
-* Hinge
-* Happn
-* Sapio
+1. Badoo
+2. OkCupid
+3. Tinder
+4. Hinge
+5. Happn
+6. Sapio
 
 ### Badoo
 
