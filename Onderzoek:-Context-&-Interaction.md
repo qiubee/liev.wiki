@@ -97,6 +97,7 @@ Gebruikersdoelen:
 * [**The Date Mix** - How Does OkCupid Work](https://www.zoosk.com/date-mix/online-dating-advice/how-does-okcupid-work/)
 * [**PCMag** - OkCupid](https://www.pcmag.com/review/320283/okcupid)
 * [**Business Insider** - I tried every major dating app — and the best one surprised me](https://www.businessinsider.com/a-23-year-old-reviews-every-major-dating-app-2015-10)
+* [**Meetopolis** - OkCupid Review](https://www.meetopolis.net/okcupid-review)
 
 ## Tinder
 
