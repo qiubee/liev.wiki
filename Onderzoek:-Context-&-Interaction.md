@@ -77,7 +77,7 @@ Gebruikersdoelen:
 * [**Behance** - New Badoo Identity](https://www.behance.net/gallery/55344175/New-Badoo-identity)
 * [**Bustle** - Here's How Dating App Badoo's Photo Verification Will Wipe Out Catfishing](https://www.bustle.com/articles/150147-heres-how-dating-app-badoos-photo-verification-will-wipe-out-catfishing)
 * [**The Evening Standard** - Forget swiping, the future of dating apps is going live](https://www.standard.co.uk/tech/badoo-live-dating-apps-future-a3857936.html)
-* [**Ignite Social Media** - Social Network Analysis Report – Demographic (July 31, 2012)](https://www.ignitesocialmedia.com/social-media-stats/2012-social-network-analysis-report/)
+* [**Ignite Social Media** - Social Network Analysis Report – Demographic (July 31, 2012)](https://www.ignitesocialmedia.com/social-media-stats/2012-social-network-analysis-report/#Badoo)
 
 ## OkCupid
 
