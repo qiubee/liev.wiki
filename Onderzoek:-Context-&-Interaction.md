@@ -114,6 +114,7 @@ Gebruikersdoelen:
 
 #### Bronnen
 * [**Business Of Apps** - Tinder Revenue and Usage Statistics (2018)](http://www.businessofapps.com/data/tinder-statistics/)
+* [**Medium** - A Tinder Progressive Web App Performance Case Study](https://medium.com/@addyosmani/a-tinder-progressive-web-app-performance-case-study-78919d98ece0)
 
 ## Hinge
 
