@@ -98,6 +98,7 @@ Gebruikersdoelen:
 * [**PCMag** - OkCupid](https://www.pcmag.com/review/320283/okcupid)
 * [**Business Insider** - I tried every major dating app — and the best one surprised me](https://www.businessinsider.com/a-23-year-old-reviews-every-major-dating-app-2015-10)
 * [**Meetopolis** - OkCupid Review](https://www.meetopolis.net/okcupid-review)
+* [**TED** - Inside OkCupid: The math of online dating (Christian Rudder)](https://www.ted.com/talks/christian_rudder_inside_okcupid_the_math_of_online_dating)
 
 ## Tinder
 
