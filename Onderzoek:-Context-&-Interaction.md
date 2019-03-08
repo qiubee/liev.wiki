@@ -129,9 +129,10 @@ Gebruikersdoelen:
 
 #### Bronnen
 
+* [**MakeUseOf** - What Is Hinge? The Dating App for People Who Hate Dating Apps](https://www.makeuseof.com/tag/hinge-dating-app/)
 * [**Datezie** - Hinge Review: Everything You Need to Know](https://www.datezie.com/hinge-review/)
-* [**TechCrunch** - Hinge is first dating app to actually measure real world success](https://techcrunch.com/2018/10/16/hinge-is-first-dating-app-to-actually-measure-real-world-success/)
 * [**Mashable** - Best free dating sites and apps for singles on a budget](https://mashable.com/roundup/best-free-dating-sites-apps-hinge-tinder-okcupid/)
+* [**TechCrunch** - Hinge is first dating app to actually measure real world success](https://techcrunch.com/2018/10/16/hinge-is-first-dating-app-to-actually-measure-real-world-success/)
 * [**The Telegraph** - Dating app is first to let you review dates to improve matches](https://www.telegraph.co.uk/technology/2018/10/18/dating-app-first-let-review-dates-improve-matches/)
 * [**PCMag** - Hinge: Tell Us How Your Date Went to Improve Recommendations](https://www.pcmag.com/news/364404/hinge-tell-us-how-your-date-went-to-improve-recommendations)
 * [**The Daily Mail** - Had a bad date? Hinge launches 'We Met' feature to let users confidentially review their first dates on the app](https://www.dailymail.co.uk/sciencetech/article-6282469/Hinge-launches-Met-feature-let-users-confidentially-review-dates-app.html)
