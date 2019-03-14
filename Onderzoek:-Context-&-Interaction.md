@@ -1,9 +1,9 @@
 # Competitor Analysis
 
-1. [Lijst dating websites & apps](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#dating-websites--apps)
-2. [Analyse](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#analyse)
+1. [List of dating websites & apps](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#dating-websites--apps)
+2. [Analysis](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#analyse)
 
-# Lijst dating websites & apps
+# List of dating websites & apps
 
 * [eHarmony](https://www.eharmony.co.uk/)
 * [Ship](http://www.getshipped.com/)
@@ -37,20 +37,20 @@
 * [Hater](https://www.haterdater.com/)
 * [Sapio](http://www.getsapio.com/)
 
-**Binnenkort verkrijgbaar**
+**Available Soon**
 
 [Happii](https://www.happii.co.uk/)
 
-**Vrienden zoeken**
+**Search new friends**
 
 [Spotafriend](https://www.spotafriend.co/)
 
-**Date review**
+**Review date**
 
 [Do I Date](https://www.doidate.com/)
 
 
-# Analyse
+# Analysis
 
 1. [Badoo](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#badoo)
 2. [OkCupid](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#okcupid)
@@ -63,16 +63,16 @@
 
 ![Badoo homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/Badoo.png)
 
-### Omschrijving
-Badoo is 's werelds meest gebruikte dating app met meer dan 415 miljoen gebruikers. Op Badoo kun je nieuwe dates vinden, nieuwe vrienden maken of gewoon chatten. Het heeft een groot netwerk verspreid over 190 landen en is beschikbaar in 47 talen. Badoo is een [_freemium_](https://hbr.org/2014/05/making-freemium-work) dienst met als tagline _**Bigger than Dating**_.
+### Summary
+Badoo is the world most used dating app with more than 415 million users. Using Badoo you can search for new dates, make new friends or just chat. It has a big network reaching over 190 countries and has 47 available languages. Badoo runs as a [_freemium_](https://hbr.org/2014/05/making-freemium-work) service with a tagline called _**Bigger than Dating**_.
 
-### Gebruiker
+### User
 
-Intenties:
+Intentions:
 
-Gebruikersdoelen:
+User Goals:
 
-#### Bronnen
+#### Resources
 
 * [**Behance** - New Badoo Identity](https://www.behance.net/gallery/55344175/New-Badoo-identity)
 * [**Bustle** - Here's How Dating App Badoo's Photo Verification Will Wipe Out Catfishing](https://www.bustle.com/articles/150147-heres-how-dating-app-badoos-photo-verification-will-wipe-out-catfishing)
@@ -83,15 +83,15 @@ Gebruikersdoelen:
 
 ![OkCupid homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/OkCupid.png)
 
-### Omschrijving
+### Summary
 
-### Gebruiker
+### User
 
-Intenties:
+Intentions:
 
-Gebruikersdoelen:
+User Goals:
 
-#### Bronnen
+#### Resources
 
 * [**Mashable** - OkCupid review](https://mashable.com/review/okcupid-dating-review/)
 * [**The Date Mix** - How Does OkCupid Work](https://www.zoosk.com/date-mix/online-dating-advice/how-does-okcupid-work/)
@@ -104,15 +104,15 @@ Gebruikersdoelen:
 
 ![Tinder homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/Tinder.jpg)
 
-### Omschrijving
+### Summary
 
-### Gebruiker
+### User
 
-Intenties:
+Intentions:
 
-Gebruikersdoelen:
+User Goals:
 
-#### Bronnen
+#### Resources
 * [**Business Of Apps** - Tinder Revenue and Usage Statistics (2018)](http://www.businessofapps.com/data/tinder-statistics/)
 * [**Medium** - A Tinder Progressive Web App Performance Case Study](https://medium.com/@addyosmani/a-tinder-progressive-web-app-performance-case-study-78919d98ece0)
 
@@ -120,15 +120,15 @@ Gebruikersdoelen:
 
 ![Hinge homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/Hinge.jpg)
 
-### Omschrijving
+### Summary
 
-### Gebruiker
+### User
 
-Intenties:
+Intentions:
 
-Gebruikersdoelen:
+User Goals:
 
-#### Bronnen
+#### Resources
 
 * [**MakeUseOf** - What Is Hinge? The Dating App for People Who Hate Dating Apps](https://www.makeuseof.com/tag/hinge-dating-app/)
 * [**Datezie** - Hinge Review: Everything You Need to Know](https://www.datezie.com/hinge-review/)
@@ -142,29 +142,29 @@ Gebruikersdoelen:
 
 ![Happn homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/Happn.jpg)
 
-### Omschrijving
+### Summary
 
-### Gebruiker
+### User
 
-Intenties:
+Intentions:
 
-Gebruikersdoelen:
+User Goals:
 
-#### Bronnen
+#### Resources
 
 ## Sapio
 
 ![Sapio homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/Sapio.png)
 
-### Omschrijving
+### Summary
 
-### Gebruiker
+### User
 
-Intenties:
+Intentions:
 
-Gebruikersdoelen:
+User Goals:
 
-#### Bronnen
+#### Resources
 
 * [**Mashable** - Sapio, the dating app that wants to help smart people hook up](https://mashable.com/2017/02/09/sapio-dating-app/)
 * [**TechCrunch** - Dating app Sapio wants you to think harder about swiping right](https://techcrunch.com/2017/03/02/dating-app-sapio-wants-you-to-think-harder-about-swiping-right/)
