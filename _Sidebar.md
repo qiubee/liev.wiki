@@ -1,6 +1,6 @@
-[**Inhoud**](https://github.com/qiubee/lets-date/wiki)
+[**Content**](https://github.com/qiubee/lets-date/wiki)
 
-**Onderzoek**
+**Research**
 * [Context & Interaction](https://github.com/qiubee/lets-date/wiki/Onderzoek:-Context-&-Interaction)
    * [Competitor Analysis](https://github.com/qiubee/lets-date/wiki/Onderzoek:-Context-&-Interaction#competitor-analysis)
    * [User Journeys](https://github.com/qiubee/lets-date/wiki/Onderzoek:-Context-&-Interaction#user-journeys)
