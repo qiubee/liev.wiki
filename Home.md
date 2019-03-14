@@ -3,12 +3,12 @@ Welcome to the lets-date wiki!
 ## Content
 ### Research
 
-1. [Context & Interaction](https://github.com/qiubee/lets-date/wiki/Onderzoek:-Context-&-Interaction)
-   * [Competitor Analysis](https://github.com/qiubee/lets-date/wiki/Onderzoek:-Context-&-Interaction#competitor-analysis)
-   * [User Journeys](https://github.com/qiubee/lets-date/wiki/Onderzoek:-Context-&-Interaction#user-journeys)
-2. [Branding](https://github.com/qiubee/lets-date/wiki/Onderzoek:-Branding)
-   * [Moodboards](https://github.com/qiubee/lets-date/wiki/Onderzoek:-Branding#moodboards)
-   * [Functionalities](https://github.com/qiubee/lets-date/wiki/Onderzoek:-Branding#functionalities)
+1. [Context & Interaction](https://github.com/qiubee/lets-date/wiki/Research:-Context-&-Interaction)
+   * [Competitor Analysis](https://github.com/qiubee/lets-date/wiki/Research:-Context-&-Interaction#competitor-analysis)
+   * [User Journeys](https://github.com/qiubee/lets-date/wiki/Research:-Context-&-Interaction#user-journeys)
+2. [Branding](https://github.com/qiubee/lets-date/wiki/Research:-Branding)
+   * [Moodboards](https://github.com/qiubee/lets-date/wiki/Research:-Branding#moodboards)
+   * [Functionalities](https://github.com/qiubee/lets-date/wiki/Research:-Branding#functionalities)
 
 ### Product
 
