@@ -1,10 +1,10 @@
 # Style Guides
 
-## Kleuren
+## Colors
 
-## Typografie
+## Typography
 
-## Elementen
+## Elements
 
 
 # Functionalities
