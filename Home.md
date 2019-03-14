@@ -1,7 +1,7 @@
 Welcome to the lets-date wiki!
 
-## Inhoud
-### Onderzoek
+## Content
+### Research
 
 1. [Context & Interaction](https://github.com/qiubee/lets-date/wiki/Onderzoek:-Context-&-Interaction)
    * [Competitor Analysis](https://github.com/qiubee/lets-date/wiki/Onderzoek:-Context-&-Interaction#competitor-analysis)
