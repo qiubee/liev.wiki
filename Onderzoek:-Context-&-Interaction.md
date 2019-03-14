@@ -166,5 +166,11 @@ Gebruikersdoelen:
 
 #### Bronnen
 
+* [**Mashable** - Sapio, the dating app that wants to help smart people hook up](https://mashable.com/2017/02/09/sapio-dating-app/)
+* [**TechCrunch** - Dating app Sapio wants you to think harder about swiping right](https://techcrunch.com/2017/03/02/dating-app-sapio-wants-you-to-think-harder-about-swiping-right/)
+* [**Refinery29** - This Dating App Wants To Match People Based On Intelligence](https://www.refinery29.com/en-us/2017/02/140195/sapio-dating-app-sapiosexual-intelligence)
+* [**Tech Times** - Meet ‘Sapio,’ The Dating App That Finds You A Match Based On Intelligence Level](https://www.techtimes.com/articles/196875/20170210/meet-sapio-the-dating-app-that-finds-you-a-match-based-on-intelligence-level.htm)
+* [**Huffington Post** - New App Hopes To Make Love Matches Based On Intelligence](https://www.huffingtonpost.com/entry/new-app-hopes-to-make-love-matches-based-on-intelligence_us_589b4d3ee4b09bd304bf2e9d)
+* [**Forbes** - Sick Of Shallow Dating Apps? Sapio Breaks The Mold To Get Real](https://www.forbes.com/sites/janetwburns/2016/11/18/sick-of-shallow-apps-sapio-breaks-the-mold-to-get-real/)
 
 # User Journeys
