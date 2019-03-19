@@ -59,7 +59,7 @@
 5. [Happn](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#happn)
 6. [Sapio](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#sapio)
 
-## Badoo
+## [Badoo](https://badoo.com/)
 
 ![Badoo homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/Badoo.png)
 
@@ -79,7 +79,7 @@ User Goals:
 * [**The Evening Standard** - Forget swiping, the future of dating apps is going live](https://www.standard.co.uk/tech/badoo-live-dating-apps-future-a3857936.html)
 * [**Ignite Social Media** - Social Network Analysis Report – Demographic (July 31, 2012)](https://www.ignitesocialmedia.com/social-media-stats/2012-social-network-analysis-report/#Badoo)
 
-## OkCupid
+## [OkCupid](https://www.okcupid.com/)
 
 ![OkCupid homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/OkCupid.png)
 
@@ -100,7 +100,7 @@ User Goals:
 * [**Meetopolis** - OkCupid Review](https://www.meetopolis.net/okcupid-review)
 * [**TED** - Inside OkCupid: The math of online dating (Christian Rudder)](https://www.ted.com/talks/christian_rudder_inside_okcupid_the_math_of_online_dating)
 
-## Tinder
+## [Tinder](https://tinder.com/)
 
 ![Tinder homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/Tinder.jpg)
 
@@ -116,7 +116,7 @@ User Goals:
 * [**Business Of Apps** - Tinder Revenue and Usage Statistics (2018)](http://www.businessofapps.com/data/tinder-statistics/)
 * [**Medium** - A Tinder Progressive Web App Performance Case Study](https://medium.com/@addyosmani/a-tinder-progressive-web-app-performance-case-study-78919d98ece0)
 
-## Hinge
+## [Hinge](https://hinge.co/)
 
 ![Hinge homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/Hinge.jpg)
 
@@ -138,7 +138,7 @@ User Goals:
 * [**PCMag** - Hinge: Tell Us How Your Date Went to Improve Recommendations](https://www.pcmag.com/news/364404/hinge-tell-us-how-your-date-went-to-improve-recommendations)
 * [**The Daily Mail** - Had a bad date? Hinge launches 'We Met' feature to let users confidentially review their first dates on the app](https://www.dailymail.co.uk/sciencetech/article-6282469/Hinge-launches-Met-feature-let-users-confidentially-review-dates-app.html)
 
-## Happn
+## [Happn](https://www.happn.com/)
 
 ![Happn homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/Happn.jpg)
 
@@ -152,7 +152,7 @@ User Goals:
 
 #### Resources
 
-## Sapio
+## [Sapio](http://www.getsapio.com/)
 
 ![Sapio homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/Sapio.png)
 
