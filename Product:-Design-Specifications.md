@@ -1,12 +1,14 @@
 # Job Stories
 
-1. Als ik op zoek ben naar een date en ik thuis op de bank zit, dan wil ik leuke dates aangeboden krijgen op basis van mijn interesses, zodat ik een leuke date kan vinden.
+1. When I'm looking for a date and I'm at home sitting on the couch, I want to get recommended dates based on my interests, so I can find a nice date.
 
-### Gekozen Job Story
+2. When I'm sitting in the tram, on my way to work, listening to music, waiting to arrive at my destination and I'm searching for someone to go on a date with sometime, I want to get offered little stories and a way to filter those stories, so I can find someone to go on a date with.
+
+### Chosen Job Story
 
 # Specifications 
 
-## Doelgroep
+## User
 
 ## Persona
 
