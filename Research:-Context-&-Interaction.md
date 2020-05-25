@@ -61,7 +61,7 @@
 
 ## [Badoo](https://badoo.com/)
 
-![Badoo homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/Badoo.png)
+![Badoo homepage](https://github.com/qiubee/lets-date/blob/master/images/Badoo.png)
 
 ### Summary
 Badoo is the world most used dating app with more than 415 million users. Using Badoo you can search for new dates, make new friends or just chat. It has a big network reaching over 190 countries and has 47 available languages. Badoo runs as a [_freemium_](https://hbr.org/2014/05/making-freemium-work) service with a tagline called _**Bigger than Dating**_.
@@ -81,7 +81,7 @@ User Goals:
 
 ## [OkCupid](https://www.okcupid.com/)
 
-![OkCupid homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/OkCupid.png)
+![OkCupid homepage](https://github.com/qiubee/lets-date/blob/master/images/OkCupid.png)
 
 ### Summary
 
@@ -102,7 +102,7 @@ User Goals:
 
 ## [Tinder](https://tinder.com/)
 
-![Tinder homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/Tinder.jpg)
+![Tinder homepage](https://github.com/qiubee/lets-date/blob/master/images/Tinder.jpg)
 
 ### Summary
 
@@ -118,7 +118,7 @@ User Goals:
 
 ## [Hinge](https://hinge.co/)
 
-![Hinge homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/Hinge.jpg)
+![Hinge homepage](https://github.com/qiubee/lets-date/blob/master/images/Hinge.jpg)
 
 ### Summary
 
@@ -140,7 +140,7 @@ User Goals:
 
 ## [Happn](https://www.happn.com/)
 
-![Happn homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/Happn.jpg)
+![Happn homepage](https://github.com/qiubee/lets-date/blob/master/images/Happn.jpg)
 
 ### Summary
 
@@ -154,7 +154,7 @@ User Goals:
 
 ## [Sapio](http://www.getsapio.com/)
 
-![Sapio homepage](https://github.com/qiubee/lets-date/blob/master/wiki/images/Sapio.png)
+![Sapio homepage](https://github.com/qiubee/lets-date/blob/master/images/Sapio.png)
 
 ### Summary
 
