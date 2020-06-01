@@ -3,7 +3,6 @@
 **Research**
 * [Context & Interaction](https://github.com/qiubee/lets-date/wiki/Research:-Context-&-Interaction)
    * [Competitor Analysis](https://github.com/qiubee/lets-date/wiki/Research:-Context-&-Interaction#competitor-analysis)
-   * [User Journeys](https://github.com/qiubee/lets-date/wiki/Research:-Context-&-Interaction#user-journeys)
 * [Branding](https://github.com/qiubee/lets-date/wiki/Research:-Branding)
    * [Style Guide](https://github.com/qiubee/lets-date/wiki/Research:-Branding#style-guide)
 
