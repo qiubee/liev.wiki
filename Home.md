@@ -7,8 +7,7 @@ Welcome to the liev wiki!
    * [Competitor Analysis](https://github.com/qiubee/lets-date/wiki/Research:-Context-&-Interaction#competitor-analysis)
    * [User Journeys](https://github.com/qiubee/lets-date/wiki/Research:-Context-&-Interaction#user-journeys)
 2. [Branding](https://github.com/qiubee/lets-date/wiki/Research:-Branding)
-   * [Moodboards](https://github.com/qiubee/lets-date/wiki/Research:-Branding#moodboards)
-   * [Functionalities](https://github.com/qiubee/lets-date/wiki/Research:-Branding#functionalities)
+   * [Style Guide](https://github.com/qiubee/lets-date/wiki/Research:-Branding#style-guide)
 
 ### Product
 
