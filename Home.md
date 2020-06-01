@@ -12,7 +12,7 @@ Welcome to the liev wiki!
 
 3. [Design Specifications](https://github.com/qiubee/lets-date/wiki/Product:-Design-Specifications)
    * [Job Stories](https://github.com/qiubee/lets-date/wiki/Product:-Design-Specifications#job-stories)
-   * [Specifications](https://github.com/qiubee/lets-date/wiki/Product:-Design-Specifications#specifications)
+   * [Features](https://github.com/qiubee/lets-date/wiki/Product:-Design-Specifications#features)
 4. [Concept](https://github.com/qiubee/lets-date/wiki/Product:-Concept)
    * [Sitemap](https://github.com/qiubee/lets-date/wiki/Product:-Concept#sitemap)
    * [Wireframes](https://github.com/qiubee/lets-date/wiki/Product:-Concept#wireframes)
