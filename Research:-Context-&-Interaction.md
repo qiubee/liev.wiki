@@ -52,12 +52,12 @@
 
 ## Analysis
 
-1. [Badoo](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#badoo)
-2. [OkCupid](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#okcupid)
-3. [Tinder](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#tinder)
-4. [Hinge](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#hinge)
-5. [Happn](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#happn)
-6. [Sapio](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#sapio)
+1. [Badoo](#badoo)
+2. [OkCupid](#okcupid)
+3. [Tinder](#tinder)
+4. [Hinge](#hinge)
+5. [Happn](#happn)
+6. [Sapio](#sapio)
 
 ### [Badoo](https://badoo.com/)
 
