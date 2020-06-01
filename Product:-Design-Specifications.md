@@ -10,12 +10,4 @@
 
 # Specifications 
 
-## User
-
-## Persona
-
-## Feature(s)
-
-## Requirements
-
-## Style Guide
+## Features
