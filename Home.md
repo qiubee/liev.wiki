@@ -1,5 +1,3 @@
-## Content
-
 In this wiki you can read the research for and product design of the website [**Liev**](https://github.com/qiubee/liev).
 
 ### Research
