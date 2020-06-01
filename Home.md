@@ -1,6 +1,7 @@
-Welcome to the liev wiki!
-
 ## Content
+
+In this wiki you can read the research for and product design of the website [**Liev**](https://github.com/qiubee/liev).
+
 ### Research
 
 1. [Context & Interaction](https://github.com/qiubee/lets-date/wiki/Research:-Context-&-Interaction)
