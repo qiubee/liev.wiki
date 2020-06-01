@@ -1,15 +1,10 @@
-# Style Guides
+# Style Guide
 
 ## Colors
 
 ## Typography
 
 ## Elements
-
-
-# Functionalities
-
-## Unique Selling Point
 
 
 
