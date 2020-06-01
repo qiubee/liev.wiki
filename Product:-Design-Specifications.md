@@ -1,7 +1,3 @@
-# Design Specifications
-
-On this page the job stories and the app features are described.
-
 ## Job Stories
 
 1. When I'm looking for a date and I'm at home sitting on the couch, I want to get recommended dates based on my interests, so I can find a nice date.
