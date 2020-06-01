@@ -5,8 +5,7 @@
    * [Competitor Analysis](https://github.com/qiubee/lets-date/wiki/Research:-Context-&-Interaction#competitor-analysis)
    * [User Journeys](https://github.com/qiubee/lets-date/wiki/Researcb:-Context-&-Interaction#user-journeys)
 * [Branding](https://github.com/qiubee/lets-date/wiki/Research:-Branding)
-   * [Moodboards](https://github.com/qiubee/lets-date/wiki/Research:-Branding#moodboards)
-   * [Functionalities](https://github.com/qiubee/lets-date/wiki/Research:-Branding#functionalities)
+   * [Style Guide](https://github.com/qiubee/lets-date/wiki/Research:-Branding#style-guide)
 
 **Product**
 * [Design Specifications](https://github.com/qiubee/lets-date/wiki/Product:-Design-Specifications)
