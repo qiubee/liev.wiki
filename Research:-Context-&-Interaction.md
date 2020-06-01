@@ -3,7 +3,7 @@
 1. [List of dating websites & apps](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#dating-websites--apps)
 2. [Analysis](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#analyse)
 
-# List of dating websites & apps
+## List of dating websites & apps
 
 * [eHarmony](https://www.eharmony.co.uk/)
 * [Ship](http://www.getshipped.com/)
@@ -50,7 +50,7 @@
 [Do I Date](https://www.doidate.com/)
 
 
-# Analysis
+## Analysis
 
 1. [Badoo](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#badoo)
 2. [OkCupid](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#okcupid)
@@ -59,14 +59,14 @@
 5. [Happn](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#happn)
 6. [Sapio](https://github.com/qiubee/lets-date/wiki/Onderzoek%3A-Context-%26-Interaction/#sapio)
 
-## [Badoo](https://badoo.com/)
+### [Badoo](https://badoo.com/)
 
 ![Badoo homepage](https://github.com/qiubee/lets-date/blob/master/images/Badoo.png)
 
-### Summary
+#### Summary
 Badoo is the world most used dating app with more than 415 million users. Using Badoo you can search for new dates, make new friends or just chat. It has a big network reaching over 190 countries and has 47 available languages. Badoo runs as a [_freemium_](https://hbr.org/2014/05/making-freemium-work) service with a tagline called _**Bigger than Dating**_.
 
-### User
+#### User
 
 Intentions:
 
@@ -79,13 +79,13 @@ User Goals:
 * [**The Evening Standard** - Forget swiping, the future of dating apps is going live](https://www.standard.co.uk/tech/badoo-live-dating-apps-future-a3857936.html)
 * [**Ignite Social Media** - Social Network Analysis Report – Demographic (July 31, 2012)](https://www.ignitesocialmedia.com/social-media-stats/2012-social-network-analysis-report/#Badoo)
 
-## [OkCupid](https://www.okcupid.com/)
+### [OkCupid](https://www.okcupid.com/)
 
 ![OkCupid homepage](https://github.com/qiubee/lets-date/blob/master/images/OkCupid.png)
 
-### Summary
+#### Summary
 
-### User
+#### User
 
 Intentions:
 
@@ -100,13 +100,13 @@ User Goals:
 * [**Meetopolis** - OkCupid Review](https://www.meetopolis.net/okcupid-review)
 * [**TED** - Inside OkCupid: The math of online dating (Christian Rudder)](https://www.ted.com/talks/christian_rudder_inside_okcupid_the_math_of_online_dating)
 
-## [Tinder](https://tinder.com/)
+### [Tinder](https://tinder.com/)
 
 ![Tinder homepage](https://github.com/qiubee/lets-date/blob/master/images/Tinder.jpg)
 
-### Summary
+#### Summary
 
-### User
+#### User
 
 Intentions:
 
@@ -138,13 +138,13 @@ User Goals:
 * [**PCMag** - Hinge: Tell Us How Your Date Went to Improve Recommendations](https://www.pcmag.com/news/364404/hinge-tell-us-how-your-date-went-to-improve-recommendations)
 * [**The Daily Mail** - Had a bad date? Hinge launches 'We Met' feature to let users confidentially review their first dates on the app](https://www.dailymail.co.uk/sciencetech/article-6282469/Hinge-launches-Met-feature-let-users-confidentially-review-dates-app.html)
 
-## [Happn](https://www.happn.com/)
+### [Happn](https://www.happn.com/)
 
 ![Happn homepage](https://github.com/qiubee/lets-date/blob/master/images/Happn.jpg)
 
-### Summary
+#### Summary
 
-### User
+#### User
 
 Intentions:
 
@@ -172,5 +172,3 @@ User Goals:
 * [**Tech Times** - Meet ‘Sapio,’ The Dating App That Finds You A Match Based On Intelligence Level](https://www.techtimes.com/articles/196875/20170210/meet-sapio-the-dating-app-that-finds-you-a-match-based-on-intelligence-level.htm)
 * [**Huffington Post** - New App Hopes To Make Love Matches Based On Intelligence](https://www.huffingtonpost.com/entry/new-app-hopes-to-make-love-matches-based-on-intelligence_us_589b4d3ee4b09bd304bf2e9d)
 * [**Forbes** - Sick Of Shallow Dating Apps? Sapio Breaks The Mold To Get Real](https://www.forbes.com/sites/janetwburns/2016/11/18/sick-of-shallow-apps-sapio-breaks-the-mold-to-get-real/)
-
-# User Journeys
