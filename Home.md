@@ -18,4 +18,4 @@ In this wiki you can read the research for and product design of the website [**
 
 ### Written articles
 
-5. [Create a secure & structered web application](qiubee/liev/wiki/Create-a-secure-&-structered-web-application)
+5. [Create a secure & structered web application](https://github.com/qiubee/liev/wiki/Create-a-secure-&-structered-web-application)
