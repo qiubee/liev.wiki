@@ -15,3 +15,7 @@ In this wiki you can read the research for and product design of the website [**
 4. [Concept](https://github.com/qiubee/lets-date/wiki/Product:-Concept)
    * [Sitemap](https://github.com/qiubee/lets-date/wiki/Product:-Concept#sitemap)
    * [Wireframes](https://github.com/qiubee/lets-date/wiki/Product:-Concept#wireframes)
+
+### Written articles
+
+5. [Create a secure & structered web application]()
