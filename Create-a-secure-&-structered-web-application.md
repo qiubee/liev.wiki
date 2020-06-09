@@ -1,5 +1,3 @@
-# Create a secure & structered web application
-
 The following article describes the different actions taken to create a secure and well structured web application that can be deployed. In this article the dating app [*Liev*](https://github.com/qiubee/liev) has been used as example. The platform and framework that have been used are [Node.js](https://nodejs.org/) and [Express](https://expressjs.com/).
 
 1. [**Backend structure**](#backend-structure)
