@@ -1,7 +1,7 @@
 The following article describes the different actions taken to create a secure and well structured web application that can be deployed. In this article the dating app [*Liev*](https://github.com/qiubee/liev) has been used as example. The platform and framework that have been used are [Node.js](https://nodejs.org/) and [Express](https://expressjs.com/).
 
 1. [**Backend structure**](#backend-structure)
-   1. [Modules](#modules)
+   1. [Route modules](#route-modules)
    2. [Middleware](#middleware)
    3. [Error Handling](#error-handling)
    4. [MVC model](#mvc-model)
@@ -18,7 +18,84 @@ The following article describes the different actions taken to create a secure a
 
 A well built backend structure is vital for clean and readable code, and for understanding the app structure. The following topics describe what actions you can take to build a clear backend structure.
 
-### Modules
+### Route modules
+
+#### What are modules?
+
+A module is a code file you can use elsewhere, in another code file. You can import code from another file to use it in your own code file. You can also export code you've created yourself and use it in another code file. When you want to use code from another file you use the `import` statement. When you want to use the code you created in a file and want to use it in another file you export the code. To do that you use the `export` statement. With this method we can divide code into seperate files that each have their own function.
+
+##### Import & export example
+
+The following code shows an example of creating a module, exporting the code and importing it in a new JavaScript file. This example uses the ECMAScript 6 version of importing and exporting code, mainly used client-side.
+
+First we create a file that exports a name.
+
+```javascript
+const name = "Brian";
+
+export { name };
+```
+
+We save this file as `name.js`. This is now a module. Now we can import the module we just created inside a new JavaScript file.
+
+```javascript
+import { name } from "./name.js";
+
+console.log(name);
+// -> Brian
+```
+
+When we log the name, it shows *Brian*.
+
+#### Node.js modules
+
+In Node.js the import and export statements are slightly different. Instead of using the ECMAScript 6 version of importing and exporting code it's using the CommonJS way. To import a module you use the `require()` statement. To export you use `exports`. If you have a single function you want to export as a module, you can use `module.exports`. If there are multiple functions you want to export you use `exports`.
+
+##### Node.js import & export example
+
+The following code shows an example of creating a module, exporting the code and importing it in a new JavaScript file. This example uses the CommonJS version of importing and exporting code, mainly used server-side.
+
+First we create a file that exports a name.
+
+```javascript
+const name = "Brian";
+
+module.exports = name;
+```
+
+We save this file as `name.js`. This is now a module. Now we can import the module we just created inside a new JavaScript file.
+
+```javascript
+const name = require("./name.js");
+
+console.log(name);
+// -> Brian
+```
+
+When we log the name, it shows *Brian*.
+
+#### Using modules in Node.js
+
+Route modules are files with functions for a dedicated route. You can use those files in your Node.js application or use a dedicated router file as [middleware](#middleware) (shown in the example below) to let the application know what to do when a user navigates to a page or sends information to the server.
+
+```javascript
+// Section of code used in the router.js file
+const router = require("express").Router();
+
+// The router modules
+const index = require("./controllers/index"),
+ login = require("./controllers/login"),
+ signup = require("./controllers/signup"),
+
+// using the modules in the router
+router.get("/", index)
+ .get("/login", login.get)
+ .get("/logout", logout)
+ .get("/signup", signup.get)
+
+// exporting the router as a module
+module.exports = router;
+```
 
 ### Middleware
 
@@ -52,7 +129,13 @@ The resources used for the topics are listed here.
 
 Resources used in topics about the backend structure.
 
-#### Modules
+#### Route modules
+
+* [Javascript: Import & Export](https://www.robinwieruch.de/javascript-import-export/)
+* [ES6 Modules and How to Use Import and Export in JavaScript](https://alligator.io/js/modules-es6/)
+* [Route Handling - Express](https://expressjs.com/en/guide/routing.html#express-router)
+* [Importing and creating modules - MDN](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Introduction#Importing_and_creating_modules)
+* [Creating route handlers](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Introduction#Creating_route_handlers)
 
 #### Middleware
 
