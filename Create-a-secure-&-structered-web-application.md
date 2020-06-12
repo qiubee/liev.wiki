@@ -135,8 +135,39 @@ To use hashing on content you can be sure the piece of content is uniquely ident
 
 #### Use hashing to store a sensitive information
 
-Most of the time when you create an application with authentication features you have to store sensitive information like a password. With hashing you can create a unique string from a password and hide the real password behind a hash string.
- 
+When creating an application with authentication features you have to store sensitive information like a password. With the hashing method you can create a unique string hash and hide the real password in the hash string. By saving the hash in a database you leave the risk of storing plain text password which is a security risk.
+
+#### How to hash a password in Express
+
+To hash a string you can use a package that does the hashing for you. I used [Bcrypt](https://www.npmjs.com/package/bcrypt) has the hashing package. Bcrypt helps you to change passwords into hash strings. In the example below you can see Bcrypt implemented inside the signup controller.
+
+```javascript
+// Section of code used in the signup.js (controller) file
+
+// this function creates a hash from a string and returns the hash
+async function hashString (string) {
+	try {
+		const salt = await genSalt();
+		const hashed = await hash(string, salt);
+		return hashed;
+	} catch (err) {
+		console.error(err);
+	}
+}
+
+async function post (req, res) {
+	// the email and password are stored in the request body
+	const user = req.body
+	// ...
+	// the password string is stored inside user.password
+	// I use the hashString function and pass the password as an argument
+	// the hashed 
+	const password = await hashString(user.password[0]);
+}
+```
+
+With this code I created a function that hashes a string input. When a user sends a form with an email and password to the server, then the `post` function will store these credentials to the database. To hash the password I have to get the password from the body. I do that with `user.password[0]`. Then I pass the user password to the `hashString` function and bind the returned hash to the password variable. I can now savely store the hash in the database without the password being human readable.
+
 ### Authentication / Authorization
 
 ## Deployment
