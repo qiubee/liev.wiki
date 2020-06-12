@@ -144,7 +144,7 @@ To hash a string you can use a package that does the hashing for you. I used [Bc
 ```javascript
 // Section of code used in the signup.js (controller) file
 
-// import the 
+// import the bcrypt module
 const { genSalt, hash } = require("bcrypt");
 
 // this function creates a hash from a string and returns the hash
