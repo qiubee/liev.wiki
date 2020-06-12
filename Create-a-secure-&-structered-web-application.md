@@ -131,7 +131,7 @@ Hashing is a method where a computer converts and is mixing an input to a string
 
 #### Why use hashing?
 
-To use hashing on content you can be sure the piece of content is uniquely identifiable, meaning if the content has been edited and hashed it will create a different hash string. Hashing is also used because it is irreversable, meaning you can't reverse a hash to get the original input.
+To use hashing on content you can be sure the piece of content is uniquely identifiable, meaning if the content has been edited and hashed it will create a different hash string. Hashing is also used because it is irreversable, meaning you can't get the same hash with a different hash function used to hash the input. It has to be precisely the same hash function the input has been hashed with.
 
 #### Use hashing to store a sensitive information
 
