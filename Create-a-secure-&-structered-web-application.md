@@ -22,7 +22,9 @@ A well built backend structure is vital for clean and readable code, and for und
 
 #### What are modules?
 
-A module is a code file you can use elsewhere, in another code file. You can import code from another file to use it in your own code file. You can also export code you've created yourself and use it in another code file. When you want to use code from another file you use the `import` statement. When you want to use the code you created in a file and want to use it in another file you export the code. To do that you use the `export` statement. With this method we can divide code into seperate files that each have their own function.
+A module is a piece of code with a particular function you can use elsewhere, in another code file. You can import code from another file to use it in your own code file and export code you've created yourself and use it in another code file. When you want to use code from a module you use the `import` statement. When you want to use the code you created in a file and want to use it in another file you export the code. To do that you use the `export` statement.
+
+Using this method we can divide code into seperate files that each have their own function. This way you create a clear overview with each module built for a particular purpose.
 
 ##### Import & export example
 
@@ -49,7 +51,9 @@ When we log the name, it shows *Brian*.
 
 #### Node.js modules
 
-In Node.js the import and export statements are slightly different. Instead of using the ECMAScript 6 version of importing and exporting code it's using the CommonJS way. To import a module you use the `require()` statement. To export you use `exports`. If you have a single function you want to export as a module, you can use `module.exports`. If there are multiple functions you want to export you use `exports`.
+In Node.js the import and export statements are slightly different. Instead of using the ECMAScript 6 version of importing and exporting code it uses CommonJS syntax.
+
+To import a module you use the `require()` statement. To export you use `exports`. If you have a single function you want to export as a module, you can use `module.exports`. If there are multiple functions you may want to export using `exports`.
 
 ##### Node.js import & export example
 
@@ -76,10 +80,19 @@ When we log the name, it shows *Brian*.
 
 #### Using modules in Node.js
 
-Route modules are files with functions for a dedicated route. You can use those files in your Node.js application or use a dedicated router file as [middleware](#middleware) (shown in the example below) to let the application know what to do when a user navigates to a page or sends information to the server.
+Route modules are files with functions for a dedicated route. You can use those files in your Node.js application or use a dedicated router file as [middleware](#middleware) (shown in the example below) to let the application know what to do when a user navigates to a page or sends information to the server. This way you have different files each handling a specific route. It also makes your code better readable, because it isn't written in a single file which can get quite large pretty fast.
+
+In the example shown below I use route modules in the router file, which handles the actions taken when a user navigates to a different page on the website.
+
+To use the Express router I imported the router module. I required Express. To get the Router object for handling routing I used `.Router()` which only imports the router.
+
+To use the router I've made several GET requests to the homepage, login and signup pages. Inside the get requests I stated the route path it will look for and instead of using a function on each request I use modules: a login module to handle the GET request to /login, a signup module to handle the GET request to /signup and the index module to handle the GET request to the index page of the website. I imported all the modules before using it in the router and by doing it this way I have seperated the code for each route.
+
 
 ```javascript
 // Section of code used in the router.js file
+
+// importing the Router object
 const router = require("express").Router();
 
 // The router modules
@@ -87,10 +100,9 @@ const index = require("./controllers/index"),
  login = require("./controllers/login"),
  signup = require("./controllers/signup"),
 
-// using the modules in the router
+// using the modules in the requests router
 router.get("/", index)
  .get("/login", login.get)
- .get("/logout", logout)
  .get("/signup", signup.get)
 
 // exporting the router as a module
@@ -113,6 +125,18 @@ To make your application more secure against possible scripting attacks or malic
 
 ### Hashing
 
+#### What is hashing?
+
+Hashing is a method where a computer converts and is mixing an input to a string with letters and numbers with a specific length.
+
+#### Why use hashing?
+
+To use hashing on content you can be sure the piece of content is uniquely identifiable, meaning if the content has been edited and hashed it will create a different hash string. Hashing is also used because it is irreversable, meaning you can't reverse a hash to get the original input.
+
+#### Use hashing to store a sensitive information
+
+Most of the time when you create an application with authentication features you have to store sensitive information like a password. With hashing you can create a unique string from a password and hide the real password behind a hash string.
+ 
 ### Authentication / Authorization
 
 ## Deployment
@@ -163,6 +187,7 @@ Resources used in topics about security.
 #### Hashing
 
 * [Hashing passwords with Node.js and Bcrypt](https://www.abeautifulsite.net/hashing-passwords-with-nodejs-and-bcrypt)
+* [What is Hashing? - Medium](https://medium.com/tech-tales/what-is-hashing-6edba0ebfa67)
 
 #### Authentication / Authorization
 
@@ -177,4 +202,3 @@ Resources used in topics about security.
 Resources used in topics about deployment.
 
 #### Deploy with Heroku
-
