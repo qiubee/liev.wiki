@@ -144,6 +144,9 @@ To hash a string you can use a package that does the hashing for you. I used [Bc
 ```javascript
 // Section of code used in the signup.js (controller) file
 
+// import the 
+const { genSalt, hash } = require("bcrypt");
+
 // this function creates a hash from a string and returns the hash
 async function hashString (string) {
 	try {
@@ -160,13 +163,13 @@ async function post (req, res) {
 	const user = req.body
 	// ...
 	// the password string is stored inside user.password
-	// I use the hashString function and pass the password as an argument
-	// the hashed 
+	// then the password is passed to the hashString function
+	// the returned hash string is stored in the password variable
 	const password = await hashString(user.password[0]);
 }
 ```
 
-With this code I created a function that hashes a string input. When a user sends a form with an email and password to the server, then the `post` function will store these credentials to the database. To hash the password I have to get the password from the body. I do that with `user.password[0]`. Then I pass the user password to the `hashString` function and bind the returned hash to the password variable. I can now savely store the hash in the database without the password being human readable.
+With this code I created a function that hashes a string input. When a user sends a form with an email and password to the server, then the `post` function will store these credentials to the database. To hash the password I have to get the password from the body. I do that with `user.password[0]`. Then I pass the user password to the `hashString` function and bind the returned hash to the password variable. Inside the function you "salt" the password, meaning the amount of times the password will get mixed up. How higher the salt, the more times it has created a different. With the password hashed I can now store the hash in the database without the password being human readable. Because Bcrypt has the ability to retrieve the original content from the hash it's possible to check when a user logs in if the credentials are correct.
 
 ### Authentication / Authorization
 
