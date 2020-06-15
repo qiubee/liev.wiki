@@ -78,7 +78,7 @@ console.log(name);
 
 When we log the name, it shows *Brian*.
 
-#### Using modules in Node.js
+#### Using route modules in Node.js
 
 Route modules are files with functions for a dedicated route. You can use those files in your Node.js application or use a dedicated router file as [middleware](#middleware) (shown in the example below) to let the application know what to do when a user navigates to a page or sends information to the server. This way you have different files each handling a specific route. It also makes your code better readable, because it isn't written in a single file which can get quite large pretty fast.
 
@@ -111,7 +111,85 @@ module.exports = router;
 
 ### Middleware
 
+#### What is middleware?
+
+Middleware is a function that can interacts with the `request` and `response` objects received when a user sends a browser request to the server. The `request` object contains information that tells the server what page has been requested by the browser. The `response` object contains the information that the server has send back to the browser containing the actual page and / or information about the status of the response. When you create middleware you process what the server has to to with the request and what it has to send back to the browser.
+
+#### Middleware used in the dating app
+
+Inside the server.js code file below you can see that a module `errorHandler` has been used in the application. To use the middleware I use `app.use()` with inside the parenthesis the `errorHandler` function. Now on every request it will use the `errorHandler` function when an error has been occured.
+
+```javascript
+// Section of code used in the server.js file
+
+// importing express and the modules that will be used as middleware
+const express = require("express");
+const router = require("./routes/router");
+const errorHandler = require("./routes/errorHandler");
+
+// creating the express app
+const app = express();
+
+app.set("view engine", "hbs")
+	//
+	.use(router) // the middleware used to handle routing
+	.use(errorHandler) // the middleware used to handle errors
+	.listen(port, function () {
+		console.log(`Listening on port \u001b[1m\u001b[36m${port}\u001b[0m\n\u001b[1m\u001b[32m${host}:${port}\u001b[0m`);
+	});
+```
+
+To see how error handling and the `errorHandler` function works, you can read the [Error handling](#error-handling) section below. For more information on how the `router` function works, you can read [Using modules in Node.js](#using-modules-in-node.js).
+
 ### Error handling
+
+#### What does error handling mean?
+
+Error handling is the process of dealin with errors. There are different error codes you can encounter when a request has been sent to the server. On each response there is a HTTP response code. The following list shows which HTTP codes are most common:
+
+| Status code | information | explanation |
+| -- | -- | -- |
+| 200 | OK | This indicates that everything so far is OK and that the client should continue the request. |
+| 304 | Not Modified | This indicates that the response has not been modified, so the client can continue to use the same cached version of the response. |
+| 404 | Not Found | This indicates that the server can not find the requested resource.|
+| 500 | Internal Server Error | This indicates that the server has encountered a situation it doesn't know how to handle. |
+
+In Express you mostly encounter the `404` and the `500` errors. A `404` error means that the page a user requested does not exist and the server can't give anything back that has not been defined. A `500` error means that something on the server has gone wrong and doesn't know what to do.
+
+#### Handling the errors
+
+In Express you there is a function that can pass errors. When you create a function with the `err` (error) and `next` parameters, you create a error handling function. The following code is an example of a error function:
+
+```javascript
+app.use(function (err, req, res, next) {
+  console.error(err)
+  res.status(500).send('Something broke!')
+})
+```
+
+In the dating app I created a error handling module that is handling each error code. Inside the `errorHandling.js` file I made the error handler.
+
+```javascript
+function errorHandler (err, req, res, next) {
+	if (!err.status) {
+		err.status = 500;
+	}
+	console.log(err);
+	switch (err.status) {
+	case 404:
+		return res.render("error", {
+			title: "This page is empty"
+		});
+	case 500:
+		return res.send("500 - Server error");
+	}
+}
+
+module.exports = errorHandler;
+
+```
+
+When a page doesn't exist I send back a page with the message that the page does not exist. When there is an unkown error status it will set the status to 500 and will send back the text *500 - Server error* to the client.
 
 ### MVC model
 
@@ -197,11 +275,16 @@ Resources used in topics about the backend structure.
 
 #### Middleware
 
+* [What is Middleware? A simple explanation.](https://medium.com/@jamischarles/what-is-middleware-a-simple-explanation-bb22d6b41d01)
+* [using Moddleware - Express](https://expressjs.com/en/guide/using-middleware.html)
+* [What does middleware and app.use actually mean in Expressjs? - Stackoverflow](https://stackoverflow.com/questions/7337572/what-does-middleware-and-app-use-actually-mean-in-expressjs)
+
 #### Error Handling
 
 * [Error handling - Express Guide](https://expressjs.com/en/guide/error-handling.html)
 * [Error Handling in Node.js](https://www.joyent.com/node-js/production/design/errors)
 * [Error handling patterns in Express - Github Gist](https://gist.github.com/zcaceres/2854ef613751563a3b506fabce4501fd)
+* [HTTP response status codes - MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
 
 #### MVC model
 
