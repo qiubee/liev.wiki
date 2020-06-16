@@ -257,6 +257,143 @@ When your done building your application you possibly want it to be accessible f
 
 ### Deploy with Heroku
 
+#### What is deploying?
+
+When you're finished building your application you might want to have the ability for others to see your application. That's possible by deploying your application to a *cloud application platform* also known as *Platform as a Service*, meaning it is an environment build for developing, running and managing user made applications without the complexity of building and maintaining the technology behind developing and deploying an application. By deploying an app you essentially are placing your app on a live server that corresponse with a website people can go to to see your application.
+
+#### Deploying an app on Heroku
+
+Heroku is one of the cloud platforms available to deploy your application. To deploy with Heroku you first have to create an Heroku account. After you created an account you can create a new app by pressing the *new* button and selecting *create new app*. Then you see an option to name the application and set the region your application will be running. After you entered the name and region you press the *create app* button to continue. Then you see the *Deploy* section allowing you different ways of deploying you application. You can use the Heroku CLI to deploy your app, but you can also connect to GitHub and link your application with Heroku. When you've linked to your repository where you saved your code you might have to take several steps to have Heroku understand what application is running.
+
+First you have to declare the app dependencies. Without declaring the dependencies inside `package.json` Heroku will not install the dependencies your application is build on and fails to deploy. You also have to state in your `package.json` which version of node the application is using. By doing this Heroku can use the same version the app is running, instead of guessing which version you're using and maybe failing to run the application.
+
+Then you have two ways of specifying on how the application can start running. The first option is to create a Procfile. In this file you write `web:` with `node` as the framework and `server.js` as your file the application code is in. The second option is to create an *npm script* to start your application. The default start script to run your application looks as follows:
+
+```json
+{
+"scripts": {
+    "start": "node server.js"
+  },
+}
+```
+
+Here the node server is running on the server.js file where all the code is located to run the application.
+
+To be sure unnecessary code isn't inside your repository and read by Heroku, you can create a `.gitignore` file. Inside this file you place the folder or filename that you don't to be saved in your repository.
+
+The last step to deploy the application is to use the command or if you want to connect to GitHub by linking Heroku to Github. I'll only be writing the steps to deploy the application using the command line interface, because the command line is more technical to understand.
+
+To deploy the application using the command line you first have to install the Heroku command line interface (CLI). Heroku as an article named [The Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli) which describes how to install the Heroku CLI for your operating system. When installed you start by logging in to your Heroku account. Type `heroku login` to connect to your account.
+
+```bash
+heroku login
+```
+
+After you've typed `heroku login` it will send you to the browser asking you to login. If you're done logging in you will see in the command line that logging in is done and that you've successfully logged in to your account.
+
+To use an existing repository you type `heroku git:remote -a <your-repository-name>`. This will add the repository to Heroku.
+
+```bash
+heroku git:remote -a my-repository
+```
+
+The last command you have to do for Heroku to build your live application is to push the code to Heroku by typing `git push heroku master`.
+
+```bash
+git push heroku master
+```
+
+After you pushed to master it will display a link of the website your application is running.
+
+Now you have your application be available for anyone to visit. If you have used confidential information in your code it is recommended to use configuration variables.
+
+#### Configuration Variables
+
+When creating an app that uses secrets in your code to for example connect to a online database, you don't want to share inside your code. The solution is to use configuration variables. These are variables you declare in a seperate file that you don't share in your repository but are used to configure the information needed for connecting to a database or an API. In Node.js there is a module called `dotenv` you can use to save your secret information. To install `dotenv` simply type the follwing in the command line:
+
+```bash
+npm install dotenv
+```
+
+When dotenv is installed you can create an *.env* file. Inside the file you state the variable, commonly written in capital letters, with an equal sign and your information in plain text.
+
+```bash
+# example
+SECRET=98NCp8w*bD%V8j
+```
+
+Inside your application file you have to import `dotenv` and use the `config` function to be able to use the information stored in the *.env* file.
+
+```javascript
+const express = require("express")
+const dotenv = require("dotenv") // import dotenv dependency
+
+dotenv.config() // configure dotenv to use information saved in .env
+
+const app = express()
+const port = 8000
+
+app.get('/', function (req, res) {
+   res.send(process.env.SECRET) // convert information from .env variable
+})
+
+app.listen(port, function () {
+        console.log(`Listening on port ${port}`);
+    });
+
+```
+
+In this example the secret will be visible when you go to the index route of the application.
+
+Now the secret variables are declared and proccessed. When you deploy your application with secret variables, you have to state these variables, inside your *.env* file, on Heroku in order to have the application be able to work. To do that you have two options. You can either use the command line with the `heroku config` command to view, set or remove configuration variables or you can use the Heroku Dashboard to type the variables individually by going into the *Settings* tab. I will describe how to use the command line to set secret variables.
+
+To use configuration variables you can use four commands to:
+
+1. [View all configuration variables](#view-all-configuration-variables)
+2. [View a single secret variable](#view-a-single-secret-variable)
+3. [Add a new secret variable](#add-a-new-secret-variable)
+4. [Delete a secret variable](#delete-a-secret-variable)
+
+To see how to set a new variable to Heroku go to [**Add a new secret variable**](#add-a-new-secret-variable).
+
+##### View all configuration variables
+
+The first command shows how to view all variables added to the application on Heroku. To view all variables type `heroku config` in the command line.
+
+```bash
+$ heroku config
+NAME=JohnDoe
+SECRET=98NCp8w*bD%V8j
+```
+
+##### View a single secret variable
+
+To view one secret variable type `heroku config:get <variable-name>` in the command line.
+
+```bash
+$ heroku config:get NAME
+JohnDoe
+```
+
+##### Add a new secret variable
+
+To add a variable to Heroku type `heroku condig:set <variable>` in the command line.
+
+```bash
+$ heroku config:set API_KEY=3vBa$=6Vh0dJ
+Adding config vars and restarting myapp... done, v12
+API_KEY: 3vBa$=6Vh0dJ
+```
+
+##### Delete a secret variable
+
+To delete a variable from Heroku type `heroku config:unset <variable-name>` in the command line.
+
+```bash
+$ heroku config:unset SECRET
+Unsetting SECRET and restarting myapp... done, v13
+```
+
 ## Resources
 
 The resources used for the topics are listed here.
@@ -319,3 +456,7 @@ Resources used in topics about security.
 Resources used in topics about deployment.
 
 #### Deploy with Heroku
+
+* [Deploy Node.js apps on Heroku - Heroku](https://devcenter.heroku.com/articles/deploying-nodejs)
+* [Configuration and config vars - Heroku](https://devcenter.heroku.com/articles/config-vars)
+* [Platform as a service - Wikipedia](https://en.wikipedia.org/wiki/Platform_as_a_service)
