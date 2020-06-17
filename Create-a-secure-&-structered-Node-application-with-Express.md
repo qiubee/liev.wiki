@@ -1,4 +1,4 @@
-The following article describes the different actions taken to create a secure and well structured web application that can be deployed. In this article the dating app [*Liev*](https://github.com/qiubee/liev) has been used as example. The platform and framework that have been used are [Node.js](https://nodejs.org/) and [Express](https://expressjs.com/).
+The following article describes the different actions taken to create a secure and well structured Node application using the Express framework that can be deployed. In this article the dating app [*Liev*](https://github.com/qiubee/liev) has been used as example. The platform and framework that have been used are [Node.js](https://nodejs.org/) and [Express](https://expressjs.com/).
 
 1. [**Backend structure**](#backend-structure)
    1. [Route modules](#route-modules)
@@ -88,7 +88,6 @@ To use the Express router I imported the router module. I required Express. To g
 
 To use the router I've made several GET requests to the homepage, login and signup pages. Inside the get requests I stated the route path it will look for and instead of using a function on each request I use modules: a login module to handle the GET request to /login, a signup module to handle the GET request to /signup and the index module to handle the GET request to the index page of the website. I imported all the modules before using it in the router and by doing it this way I have seperated the code for each route.
 
-
 ```javascript
 // Section of code used in the router.js file
 
@@ -97,13 +96,17 @@ const router = require("express").Router();
 
 // The router modules
 const index = require("./controllers/index"),
- login = require("./controllers/login"),
- signup = require("./controllers/signup"),
+    login = require("./controllers/login"),
+    //
+    signup = require("./controllers/signup"),
+    //
 
 // using the modules in the requests router
 router.get("/", index)
- .get("/login", login.get)
- .get("/signup", signup.get)
+    .get("/login", login.get)
+    //
+    .get("/signup", signup.get)
+    //
 
 // exporting the router as a module
 module.exports = router;
@@ -131,12 +134,10 @@ const errorHandler = require("./routes/errorHandler");
 const app = express();
 
 app.set("view engine", "hbs")
-	//
-	.use(router) // the middleware used to handle routing
-	.use(errorHandler) // the middleware used to handle errors
-	.listen(port, function () {
-		console.log(`Listening on port \u001b[1m\u001b[36m${port}\u001b[0m\n\u001b[1m\u001b[32m${host}:${port}\u001b[0m`);
-	});
+    //
+    .use(router) // the middleware used to handle routing
+    .use(errorHandler) // the middleware used to handle errors
+    //
 ```
 
 To see how error handling and the `errorHandler` function works, you can read the [Error handling](#error-handling) section below. For more information on how the `router` function works, you can read [Using modules in Node.js](#using-modules-in-node.js).
@@ -147,7 +148,7 @@ To see how error handling and the `errorHandler` function works, you can read th
 
 Error handling is the process of dealin with errors. There are different error codes you can encounter when a request has been sent to the server. On each response there is a HTTP response code. The following list shows which HTTP codes are most common:
 
-| Status code | information | explanation |
+| Status code | Information | Explanation |
 | -- | -- | -- |
 | 200 | OK | This indicates that everything so far is OK and that the client should continue the request. |
 | 304 | Not Modified | This indicates that the response has not been modified, so the client can continue to use the same cached version of the response. |
@@ -171,18 +172,18 @@ In the dating app I created a error handling module that is handling each error 
 
 ```javascript
 function errorHandler (err, req, res, next) {
-	if (!err.status) {
-		err.status = 500;
-	}
-	console.log(err);
-	switch (err.status) {
-	case 404:
-		return res.render("error", {
-			title: "This page is empty"
-		});
-	case 500:
-		return res.send("500 - Server error");
-	}
+    if (!err.status) {
+        err.status = 500;
+    }
+    console.log(err);
+    switch (err.status) {
+    case 404:
+        return res.render("error", {
+            title: "This page is empty"
+        });
+    case 500:
+        return res.send("500 - Server error");
+    }
 }
 
 module.exports = errorHandler;
@@ -291,23 +292,23 @@ const { genSalt, hash } = require("bcrypt");
 
 // this function creates a hash from a string and returns the hash
 async function hashString (string) {
-	try {
-		const salt = await genSalt();
-		const hashed = await hash(string, salt);
-		return hashed;
-	} catch (err) {
-		console.error(err);
-	}
+    try {
+        const salt = await genSalt();
+        const hashed = await hash(string, salt);
+        return hashed;
+    } catch (err) {
+        console.error(err);
+    }
 }
 
 async function post (req, res) {
-	// the email and password are stored in the request body
-	const user = req.body
-	// ...
-	// the password string is stored inside user.password
-	// then the password is passed to the hashString function
-	// the returned hash string is stored in the password variable
-	const password = await hashString(user.password[0]);
+    // the email and password are stored in the request body
+    const user = req.body
+
+    // 1. the password string is stored inside user.password
+    // 2. then the password is passed to the hashString function
+    // 3. the returned hash string is stored in the password variable
+    const password = await hashString(user.password[0]);
 }
 ```
 
@@ -477,10 +478,10 @@ Resources used in topics about the backend structure.
 #### Middleware
 
 * [What is Middleware? A simple explanation.](https://medium.com/@jamischarles/what-is-middleware-a-simple-explanation-bb22d6b41d01)
-* [using Moddleware - Express](https://expressjs.com/en/guide/using-middleware.html)
+* [Using Middleware - Express](https://expressjs.com/en/guide/using-middleware.html)
 * [What does middleware and app.use actually mean in Expressjs? - Stackoverflow](https://stackoverflow.com/questions/7337572/what-does-middleware-and-app-use-actually-mean-in-expressjs)
 
-#### Error Handling
+#### Error handling
 
 * [Error handling - Express Guide](https://expressjs.com/en/guide/error-handling.html)
 * [Error Handling in Node.js](https://www.joyent.com/node-js/production/design/errors)
