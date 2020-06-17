@@ -193,6 +193,70 @@ When a page doesn't exist I send back a page with the message that the page does
 
 ### MVC model
 
+MVC is a model that stands for Model (M), View (V), Controller (C). Its a design pattern that has the goal to seperate functionality into three components:
+
+* [Model](#model)
+* [View](#view)
+* [Controller](#controller)
+
+Each component handles a dedicated part of the entire application that either handles requests, interact with the data or has to render the correct page.
+
+#### Model
+
+The model is the part that controls the manipulation with the data. It is responsible for getting and changing the data. This means it adds data to the database, changes data stored in a database, or deletes data from the database. It primarily does this based on the actions taken on behalf of the controller. The controller can request data from the model to render the view.
+
+#### View
+
+The view is the actual page the user gets back from the server. The view consists of HTML and CSS, it is the page the browser can understand. A view can also be dynamic. This means that it can render different parts of the page based on the data passed from the controller. A controller can request data from the database and pass it to the view. The view can then insert the data in the page and render the final page. To pass dynamic values to the view you have to use a *templating engine*. A templating engine is a system with its own syntax and logic that can render dynamic values inside a page.
+
+#### Controller
+
+The controller is the part that handles what to do when it receives a request from the user and what to send back to the user. It processes the request, e.g. a GET request or a POST request and processes the input from the user, it interacts with the model to request, manipulate or add data, and it passes the dynamic values from the model to the view to render the page and send the page with the correct information to the user.
+
+#### Using the MVC model in an application
+
+Inside the dating app I used the MVC model to seperate the functions of handling requests, interacting with data and rendering the correct page. The app has now the following tree structure:
+
+```tree
+.
+├── [database]
+│   └── database.js
+│
+├── [modules]
+│   ├── age.js
+│   ├── country.js
+│   └── week-number.js
+│
+├── [public]
+│   ├── [css]
+│   ├── [fonts]
+│   ├── [images]
+│   └── [js]
+│
+├── [routes]
+│   ├── [controllers]
+│   ├── errorHandler.js
+│   └── router.js
+│
+├── [views]
+│   ├── [layouts]
+│   ├── [partials]
+│   ├── about.hbs
+│   ├── cat.hbs
+│   ├── create-profile.hbs
+│   ├── error.hbs
+│   ├── home.hbs
+│   ├── index.hbs
+│   ├── login.hbs
+│   ├── mail.hbs
+│   ├── profile.hbs
+│   └── signup.hbs
+```
+
+With this structure each functionality is placed inside its own folder. The model is inside the *database* folder and the database file manages the interaction with the database, the view is inside the *view* folder and manages what part of a page and which values have to be rendered based on the values passed by the controller, and the controller is inside the *controllers* folder inside the *routes* folder to handle each request and sends back the correct page to the user.
+
+To be able to have the controller interact with the model and view I've made a database module to interact with the database and used a templating engine to pass values and render the page. The templating engine I used is [Handlebars](https://handlebarsjs.com/), because its syntax is reminicent to the JavaScript syntax and uses JavaScript logic to render different parts of a page based on the values passed from the controller.
+
 ## Security
 
 To make your application more secure against possible scripting attacks or malicious intent you have to make sure your security is set up. The following topics describe what you can do to add security in your code.
@@ -211,7 +275,7 @@ Hashing is a method where a computer converts and is mixing an input to a string
 
 To use hashing on content you can be sure the piece of content is uniquely identifiable, meaning if the content has been edited and hashed it will create a different hash string. Hashing is also used because it is irreversable, meaning you can't get the same hash with a different hash function used to hash the input. It has to be precisely the same hash function the input has been hashed with.
 
-#### Use hashing to store a sensitive information
+#### Using hashing to store sensitive information
 
 When creating an application with authentication features you have to store sensitive information like a password. With the hashing method you can create a unique string hash and hide the real password in the hash string. By saving the hash in a database you leave the risk of storing plain text password which is a security risk.
 
@@ -424,6 +488,9 @@ Resources used in topics about the backend structure.
 * [HTTP response status codes - MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
 
 #### MVC model
+
+* [What is MVC? Simple Explanation - YouTube](https://www.youtube.com/watch?v=pCvZtjoRq1I)
+* [How to Build and Structure a Node.js MVC Application](https://www.sitepoint.com/node-js-mvc-application/)
 
 ### Security
 
