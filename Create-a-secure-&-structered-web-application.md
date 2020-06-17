@@ -216,7 +216,7 @@ The controller is the part that handles what to do when it receives a request fr
 
 #### Using the MVC model in an application
 
-Inside the dating app I used the MVC model to seperate the functions of handling requests, interacting with data and rendering the correct page. The app has now the following tree structure:
+Inside the dating app I used the MVC model to seperate the functions of handling requests, interacting with data and rendering the correct page. The app now has the following tree structure:
 
 ```tree
 .
