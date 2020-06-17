@@ -1,4 +1,4 @@
-The following article describes the different actions taken to create a secure and well structured Node application using the Express framework that can be deployed. In this article the dating app [*Liev*](https://github.com/qiubee/liev) has been used as example. The platform and framework that have been used are [Node.js](https://nodejs.org/) and [Express](https://expressjs.com/).
+The following article describes the different actions taken to create a secure and well structured Node application with Express as framework and describes how to deploy a Node application. In this article the dating app [*Liev*](https://github.com/qiubee/liev) has been used as example. The platform and framework that have been used are [Node.js](https://nodejs.org/) and [Express](https://expressjs.com/).
 
 1. [**Backend structure**](#backend-structure)
    1. [Route modules](#route-modules)
