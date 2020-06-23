@@ -316,6 +316,22 @@ With this code I created a function that hashes a string input. When a user send
 
 ### Authentication / Authorization
 
+When you create an app you might want to have a user to create an account and login to that account to have the ability to use features of your app. To do that you need [**authentication**](#what-is-authentication?). When you don't want a user to do anything on your website without certain permission you need [**authorization**](#what-is-authorization?). These concepts are each described in the sections below.
+
+#### What is authentication?
+
+Authentication is the method to verify an identity. On the web it means whether a user is known by the website by looking up the users credentials inside the database.
+
+#### Methods to authenticate
+
+There are multiple methods to authenticate a user. There is either *stateful* authentication or *stateless* authentication.
+
+Stateful authentication is the method when the information to verify a user is stored server-side as a session, meaning the information either is saved on the server in memory, in cache or saved in a database. The most common way for stateful authentication is to use [**sessions**](#sessions).
+
+#### What is authorization?
+
+Authorization is the method to verify for user permission. On the web it means that a user either has permission to perform a certain action on website or not.
+
 ## Deployment
 
 When your done building your application you possibly want it to be accessible for anyone to use your application. The following topic describes how you can deploy your application so anyone can visit your application.
